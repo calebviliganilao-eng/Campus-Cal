@@ -1,0 +1,1 @@
+The development-signed releases/CampusCal-debug.apk targets the Android Studio emulator at http://10.0.2.2:8000/api. From the project root run adb install -r releases/CampusCal-debug.apk. For a physical phone use the USB build instructions in the root README.
