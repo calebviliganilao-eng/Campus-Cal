@@ -89,5 +89,9 @@ PHPUnit defaults to an isolated in-memory SQLite database. To also run against M
 ## Device acceptance
 Register a student on Android, submit an event and confirm pending status under Account. Sign into the website as administrator, review the submission and approve it. Refresh Android and select the event date in Calendar. Submit a ticket listing, review its private proof on the admin website and approve it. With a separate buyer request a ticket. Confirm in the seller account and check both accounts' notices and remaining availability. Change the event room in Admin and refresh the account notices. For expiry, leave a listing with unsold inventory until the event ends with the scheduler running.
 
-## Included APK
-The development-signed releases/CampusCal-debug.apk targets the Android Studio emulator at http://10.0.2.2:8000/api. From the project root run adb install -r releases/CampusCal-debug.apk. For a physical phone use the USB build instructions in the root README.
+## Download CampusCal for Android
+Download the latest phone-installable APK from [GitHub Releases](https://github.com/calebviliganilao-eng/Campus-Cal/releases/latest/download/CampusCal-Android.apk).
+
+On Android, open the link, download `CampusCal-Android.apk`, then tap the downloaded file and choose **Install**. If prompted, allow your browser or Files app to install unknown apps. The app connects to the production CampusCal API over HTTPS; it does not require a local server or emulator.
+
+This direct-download APK is signed with the Android debug key for sideloading and demonstrations. It is not signed for Google Play distribution. If Android reports a signature conflict with an older installation, uninstall that copy before installing this APK; uninstalling removes its local app data.
